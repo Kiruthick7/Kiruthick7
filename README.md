@@ -15,6 +15,9 @@
     <a href="https://kiruthickdev.vercel.app/" target="_blank">
       <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=globe&logoColor=white" alt="Portfolio" />
     </a>
+    <a href="https://me.developers.google.com/u/kiruthick7" target="_blank">
+      <img src="https://img.shields.io/badge/Google_Developers-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Developers" />
+    </a>
     <a href="https://linkedin.com/in/kiruthick" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
@@ -76,3 +79,4 @@ Built [**StadiumOPS**](https://github.com/Kiruthick7/StadiumOPS) — a real-time
 - 🎯 **Targeting:** Open to new opportunities for SDE, Data Engineer, and AI Engineer roles.
 - 📚 **Learning:** Exploring Azure cloud services and Model Context Protocol (MCP) integrations.
 - 📍 **Base:** Bengaluru, India
+

@@ -12,7 +12,7 @@
   </p>
 
   <p align="center">
-    <a href="https://kiruthickdev.vercel.app/" target="_blank">
+    <a href="https://kiruthick.is-a.dev/" target="_blank">
       <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=globe&logoColor=white" alt="Portfolio" />
     </a>
     <a href="https://me.developers.google.com/u/kiruthick7" target="_blank">
